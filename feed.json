@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-16T21:40:10.788197Z",
+  "collectedAt": "2026-12-17T07:09:46.929637Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-15T19:40:10.788197Z",
+  "windowStart": "2026-12-16T05:09:46.929637Z",
   "channelsTracked": 15,
   "channelsFailed": [],
   "videoCount": 4,
@@ -33,7 +33,7 @@
       "priority": "low",
       "videoId": "GFFdwgnHrCs",
       "publishedAt": "2026-12-16T16:30:09Z",
-      "title": "Your 9 to 5 Pays the Bills. Your 5 to 9 Decides Who You Become",
+      "title": "Watch These 18 Minutes and You'll Never Waste Another Evening",
       "url": "https://www.youtube.com/watch?v=GFFdwgnHrCs",
       "durationSeconds": 1127,
       "duration": "18:47",
