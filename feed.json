@@ -1,10 +1,10 @@
 {
-  "collectedAt": "2026-12-19T06:05:58.375998Z",
+  "collectedAt": "2026-12-19T13:07:35.525638Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-18T04:05:58.375998Z",
+  "windowStart": "2026-12-18T11:07:35.525638Z",
   "channelsTracked": 15,
   "channelsFailed": [],
-  "videoCount": 3,
+  "videoCount": 4,
   "videos": [
     {
       "channel": "The AI Dude - Tamil",
@@ -16,6 +16,17 @@
       "durationSeconds": 787,
       "duration": "13:07",
       "description": "Join our 6weeks GenAI architect course:\n🔗 https://becomeaneagle.edgeone.app/?form=form_manoj-interest-whatsapp\n\n1:1 Mentorship:\n🔗 https://topmate.io/the_ai_dude\n\nFollow and support me:\n📺 YouTube –    / @theaidude-tamil  \n📸 Instagram –   / the_ai_dude  \n💼 LinkedIn –   / manojkumar-vasudevan-6369b1131\n\nWhile everyone is talking about OpenAI, Claude and Google Gemini, DeepSeek is quietly making moves in the open-weight AI space! \n\nIn this video, we explore DeepSeek V4.1 Flash, its benchmark performance, coding capabilities, reasoning abilities and potential to compete with leading proprietary AI models.\n\nThe AI industry is rapidly evolving, and open-weight language models could play a major role in shaping the future of artificial intelligence in 2027.\n\nInstead of depending entirely on expensive proprietary AI models, developers, AI engineers, entrepreneurs and businesses can explore open-weight alternatives for building AI agents, coding applications, automation workflows and custom AI solutions.\n\nWe also discuss terminal-based coding benchmarks, model performance comparisons, inference costs and the possibilities of running your own LLM on local infrastructure or a dedicated server with suitable hardware.\n\nWhat you will learn in this video:\n\nDeepSeek V4.1 Flash model overview\n\nDeepSeek benchmark performance analysis\n\nDeepSeek vs Claude vs GPT\n\nTerminal-based AI coding capabilities\n\nOpen-weight vs proprietary AI models\n\nCost-effective AI application development\n\nRunning LLMs locally or on your own server\n\nBuilding AI agents using open-weight models\n\nWhy open-weight AI could become increasingly important in 2027\n\nCould DeepSeek challenge expensive AI models and make advanced AI development more accessible to everyone?\n\nWatch the complete video to understand the technology, performance, opportunities and practical use cases behind this DeepSeek update.\n\n#deepseek  #deepseekv4 #deepseekflash #openweight  #llm  #claude  #chatgpt  #aicoding  #aiagents  #ai2027  #aitamil  #theaidude #deepseekai #deepseek #deepseekai #aitamil #deepseekupdates"
+    },
+    {
+      "channel": "Krish Naik",
+      "priority": "high",
+      "videoId": "Bolzhwfg0kc",
+      "publishedAt": "2026-12-19T09:53:52Z",
+      "title": "The New AI SDLC: 6 Stages Every Engineer Must Know in 2027",
+      "url": "https://www.youtube.com/watch?v=Bolzhwfg0kc",
+      "durationSeconds": 1269,
+      "duration": "21:09",
+      "description": "AI agents now write code, run tests and deploy software. So what happens to the software development lifecycle? In this video I break down the new AI SDLC in 6 stages, compare it with the traditional SDLC, and show a real project built with coding agents, from local development to production.\n\nYou will learn:\n✅ How AI agents help with requirements, and why humans still validate them\n✅ Spec-driven development vs vibe coding\n✅ 5 context engineering techniques: write, select, compress, isolate, inspect\n✅ Agentic development, multi-agent teams and harness engineering\n✅ Why testing alone is not enough for LLM apps, and where evals fit\n✅ Sandboxing, prompt injection defenses and human approval\n\n🎄🎅 Christmas & New Year Special Offer! 🎉\n\nGet FLAT 15% OFF on ALL our courses, including AI PRO Subscription!\n\n🎁 Coupon Code: KRISH15\n\n🚀 AI System Design & Infrastructure Bootcamp:\\\n[https://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15](https://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15\\&utm_source=chatgpt.com)\n\n🔥 AI Forward Deployed Engineer (FDE) Bootcamp:\\\n[https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14](https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14\\&utm_source=chatgpt.com)\n\n💎 AI PRO Subscription (All Live Bootcamps + Recorded Courses):\\\n[https://www.krishnaik.in/ai-pro-subscription](https://www.krishnaik.in/ai-pro-subscription?utm_source=chatgpt.com)\n\n📞 Counselling Team:\\\n+91 91115 33440 | +91 84848 37781\n\n❤️ Make 2027 your breakthrough year in AI!\n\nKeep Learning, Keep Growing! 🚀\n\nTIMESTAMPS\n0:00 What if your AI agent goes rogue?\n0:17 The new software development lifecycle\n0:52 The traditional SDLC\n1:37 What generative AI and agents changed\n2:54 Who does what in a traditional team\n4:07 The mistake most developers make\n4:51 The AI SDLC roadmap\n5:03 Stage 1: AI-assisted requirement engineering\n7:49 Stage 2: Spec-driven development and AI system design\n8:31 Vibe coding vs writing the spec first\n10:35 Stage 3: Context engineering\n12:04 5 context engineering techniques\n13:25 Stage 4: Agentic development and harness engineering\n14:23 Multi-agent development teams\n14:53 What is harness engineering?\n15:42 Stage 5: Continuous testing and evals\n16:58 Stage 6: AI safety and security by design\n18:38 Real project: local to production with coding agents\n20:28 Recap and what to learn next\n\n#AISDLC #AIAgents #SpecDrivenDevelopment #ContextEngineering #HarnessEngineering #SoftwareEngineering #KrishNaik"
     },
     {
       "channel": "Think School",
