@@ -1,22 +1,11 @@
 {
-  "collectedAt": "2026-12-20T06:10:35.973810Z",
+  "collectedAt": "2026-12-20T13:12:15.520533Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-19T04:10:35.973810Z",
+  "windowStart": "2026-12-19T11:12:15.520533Z",
   "channelsTracked": 15,
   "channelsFailed": [],
   "videoCount": 7,
   "videos": [
-    {
-      "channel": "Krish Naik",
-      "priority": "high",
-      "videoId": "Bolzhwfg0kc",
-      "publishedAt": "2026-12-19T09:53:52Z",
-      "title": "The New AI SDLC: 6 Stages Every Engineer Must Know in 2027",
-      "url": "https://www.youtube.com/watch?v=Bolzhwfg0kc",
-      "durationSeconds": 1269,
-      "duration": "21:09",
-      "description": "AI agents now write code, run tests and deploy software. So what happens to the software development lifecycle? In this video I break down the new AI SDLC in 6 stages, compare it with the traditional SDLC, and show a real project built with coding agents, from local development to production.\n\nYou will learn:\n✅ How AI agents help with requirements, and why humans still validate them\n✅ Spec-driven development vs vibe coding\n✅ 5 context engineering techniques: write, select, compress, isolate, inspect\n✅ Agentic development, multi-agent teams and harness engineering\n✅ Why testing alone is not enough for LLM apps, and where evals fit\n✅ Sandboxing, prompt injection defenses and human approval\n\n🎄🎅 Christmas & New Year Special Offer! 🎉\n\nGet FLAT 15% OFF on ALL our courses, including AI PRO Subscription!\n\n🎁 Coupon Code: KRISH15\n\n🚀 AI System Design & Infrastructure Bootcamp:\\\n[https://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15](https://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15\\&utm_source=chatgpt.com)\n\n🔥 AI Forward Deployed Engineer (FDE) Bootcamp:\\\n[https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14](https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14\\&utm_source=chatgpt.com)\n\n💎 AI PRO Subscription (All Live Bootcamps + Recorded Courses):\\\n[https://www.krishnaik.in/ai-pro-subscription](https://www.krishnaik.in/ai-pro-subscription?utm_source=chatgpt.com)\n\n📞 Counselling Team:\\\n+91 91115 33440 | +91 84848 37781\n\n❤️ Make 2027 your breakthrough year in AI!\n\nKeep Learning, Keep Growing! 🚀\n\nTIMESTAMPS\n0:00 What if your AI agent goes rogue?\n0:17 The new software development lifecycle\n0:52 The traditional SDLC\n1:37 What generative AI and agents changed\n2:54 Who does what in a traditional team\n4:07 The mistake most developers make\n4:51 The AI SDLC roadmap\n5:03 Stage 1: AI-assisted requirement engineering\n7:49 Stage 2: Spec-driven development and AI system design\n8:31 Vibe coding vs writing the spec first\n10:35 Stage 3: Context engineering\n12:04 5 context engineering techniques\n13:25 Stage 4: Agentic development and harness engineering\n14:23 Multi-agent development teams\n14:53 What is harness engineering?\n15:42 Stage 5: Continuous testing and evals\n16:58 Stage 6: AI safety and security by design\n18:38 Real project: local to production with coding agents\n20:28 Recap and what to learn next\n\n#AISDLC #AIAgents #SpecDrivenDevelopment #ContextEngineering #HarnessEngineering #SoftwareEngineering #KrishNaik"
-    },
     {
       "channel": "The AI Dude - Tamil",
       "priority": "high",
@@ -38,6 +27,17 @@
       "durationSeconds": 409,
       "duration": "6:49",
       "description": "Book Link - https://unquit.aidudetamil.com/\nCommunity Link - https://community.aidude.si/welcome\n\nI'm incredibly happy to introduce my book, UNQUIT  A Perfect Playbook for a Side Hustle, to my YouTube family.\n\nThis is not just another book about making money or starting a business. It is a collection of my real-life experiences, lessons, challenges and strategies from the last six years of building side hustles while working a full-time IT job.\n\nFrom managing my time and learning new skills to freelancing, building professional networks, creating additional income opportunities and eventually becoming an entrepreneur, every chapter is inspired by something I have personally experienced.\n\nI haven't written about things I haven't tried. I've written about what I have done, what I have learned and how you can apply those lessons in your own life.\n\nWhat UNQUIT will help you explore:\n\nStarting a side hustle without quitting your full-time job.\n\nManaging your time effectively alongside a 9-to-5 career.\n\nIdentifying your passion and turning it into an opportunity.\n\nLearning high-value skills and continuously upskilling.\n\nGetting started with freelancing.\n\nBuilding additional income streams.\n\nCreating a valuable professional network.\n\nLeveraging AI and technology in your side hustle.\n\nDeveloping an entrepreneurial mindset.\n\nBuilding something meaningful while maintaining financial stability.\n\nMany of us have dreams beyond our regular jobs. We want to pursue our passion, build something of our own and create additional income. But we often struggle to take the first step.\n\nUNQUIT is my attempt to help you take that first step.\n\nOn December 12, 2026, my birthday, I launched this book as a special milestone in my personal and professional journey.\n\nMy message is simple:\n\nYou don't have to quit your job to start chasing your dreams. Start small, learn consistently, build patiently and create opportunities for yourself.\n\nDon't QUIT. UNQUIT.\n\nThank you to everyone who has supported me throughout this journey. This achievement would not feel complete without sharing it with my YouTube community.\n\nWith love,\nManoj Kumar\nAuthor - UNQUIT\n\n#unquit #sidehustle  #booklaunch  #theaidude #entrepreneurship  #passiveincome  #freelancing  #careergrowth  #financialfreedom  #tamilmotivation #unquitbook #aidudebook"
+    },
+    {
+      "channel": "Krish Naik",
+      "priority": "high",
+      "videoId": "6xa91sTmHYA",
+      "publishedAt": "2026-12-20T07:56:47Z",
+      "title": "Rattle Explained: Anthropic's Language Where AI Must Prove Its Code",
+      "url": "https://www.youtube.com/watch?v=6xa91sTmHYA",
+      "durationSeconds": 663,
+      "duration": "11:03",
+      "description": "Anthropic has released Rattle, a Rust-like programming language where code is not just tested, it is proved correct. In this video I explain why it exists, how it works in simple words, what is inside the repo, and why you should not use it in production yet.\n\nYou will learn:\n✅ Testing vs proving, with a simple maths teacher example\n✅ Why nobody proves their code today, and how AI changes that\n✅ The three parts of the repo: rattle, antt and x86-model\n✅ What \"requires\" and \"ensures\" mean\n✅ The three catches you should know\n\n🔗 Repo: https://github.com/anthropics/rattle\n\nTIMESTAMPS\n0:00 Anthropic's new programming language\n0:37 AI writes the code, but who checks it?\n1:23 Testing vs proving\n2:37 Why does nobody prove their code?\n3:03 Why Rattle exists\n4:03 What's inside the repo\n4:45 AnTT: the judge that checks proofs\n5:25 x86-model: proof down to the chip\n6:19 requires and ensures explained\n7:37 Demos verified with Rattle\n8:34 The three catches\n9:55 Should you care about it?\n10:39 Where to start\n\n#Rattle #Anthropic #Rust #FormalVerification #AICoding #KrishNaik"
     },
     {
       "channel": "Raj Shamani",
