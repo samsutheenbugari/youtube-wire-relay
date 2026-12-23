@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-22T21:53:04.936323Z",
+  "collectedAt": "2026-12-23T07:08:45.214249Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-21T19:53:04.936323Z",
+  "windowStart": "2026-12-22T05:08:45.214249Z",
   "channelsTracked": 15,
   "channelsFailed": [],
   "videoCount": 6,
@@ -66,7 +66,7 @@
       "priority": "low",
       "videoId": "L2mps061q34",
       "publishedAt": "2026-12-22T16:30:15Z",
-      "title": "Being Rejected Hurts Less Than What You Do to Fit In | Dr. Gabor Maté",
+      "title": "Do This Every Time You Feel Guilty for Putting Yourself First",
       "url": "https://www.youtube.com/watch?v=L2mps061q34",
       "durationSeconds": 2998,
       "duration": "49:58",
