@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-24T21:56:58.383018Z",
+  "collectedAt": "2026-12-25T07:36:37.197408Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-23T19:56:58.383018Z",
+  "windowStart": "2026-12-24T05:36:37.197408Z",
   "channelsTracked": 15,
   "channelsFailed": [],
   "videoCount": 9,
@@ -88,7 +88,7 @@
       "priority": "low",
       "videoId": "tM2uUeGLxKY",
       "publishedAt": "2026-12-24T16:30:29Z",
-      "title": "The 2 Phone Calls That Show Who Your Real Friends Are | Simon Sinek",
+      "title": "Do You Listen Better to Strangers Than to the People You Love? | Simon Sinek",
       "url": "https://www.youtube.com/watch?v=tM2uUeGLxKY",
       "durationSeconds": 2834,
       "duration": "47:14",
