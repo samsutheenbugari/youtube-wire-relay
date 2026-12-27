@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-27T07:04:17.642726Z",
+  "collectedAt": "2026-12-27T14:27:03.809680Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-26T05:04:17.642726Z",
+  "windowStart": "2026-12-26T12:27:03.809680Z",
   "channelsTracked": 15,
   "channelsFailed": [],
   "videoCount": 6,
@@ -44,7 +44,7 @@
       "priority": "medium",
       "videoId": "YRCwfsryyLg",
       "publishedAt": "2026-12-26T15:39:32Z",
-      "title": "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO605 Raj Shamani",
+      "title": "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO606 Raj Shamani",
       "url": "https://www.youtube.com/watch?v=YRCwfsryyLg",
       "durationSeconds": 3549,
       "duration": "59:09",
