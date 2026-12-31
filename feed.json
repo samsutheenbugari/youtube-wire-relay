@@ -1,10 +1,10 @@
 {
-  "collectedAt": "2026-12-30T22:44:14.183151Z",
+  "collectedAt": "2026-12-31T07:53:57.021866Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-29T20:44:14.183151Z",
+  "windowStart": "2026-12-30T05:53:57.021866Z",
   "channelsTracked": 15,
   "channelsFailed": [],
-  "videoCount": 5,
+  "videoCount": 6,
   "videos": [
     {
       "channel": "The AI Dude - Tamil",
@@ -38,6 +38,17 @@
       "durationSeconds": 846,
       "duration": "14:06",
       "description": "LEARN & GROW \n\nJoin the Gen AI Program\nhttps://becomeaneagle.edgeone.app/?form=form_thiru-interest-youtube\n\n1:1 Mentorship\nhttps://topmate.io/thirumurugan_r\n\nCONNECT WITH ME\n\nInstagram: https://www.instagram.com/ai_with_thiru\n\nLinkedIn: https://www.linkedin.com/in/thirumurugan-r-85a41b24a\n\nGitHub: https://github.com/Thirumurugan240\n\nCan you imagine a programming language called BLOOD? 🩸\n\nIn this video, let's explore the BLOOD Programming Language, understand how it works, its unique concepts, and what makes it different from traditional programming languages.\n\nHere's what you'll discover:\nWhat is BLOOD Programming Language?\nWhy was BLOOD created?\nHow does BLOOD programming work?\nPractical examples and interesting features.\nHow it compares with traditional programming languages.\nIf you're curious about programming languages and weird innovations in tech, this video is for you!\n\nSubscribe to AI with Thiru for more AI tutorials, tools, and practical AI engineering content!\n\nIf you want to learn ML, DL, NLP, Gen AI, AI Agents, and Agentic AI in Tamil, subscribe now.\n\nBLOOD programming language, what is BLOOD language, BLOOD language explained, how BLOOD programming works, unusual coding languages, weird programming languages, programming language innovations, alternative coding languages, programming languages in 2026, developer technologies, coding experiments\n\n#BloodProgramming #ProgrammingLanguage #Coding #Programming #TechExplained #Developer #SoftwareDevelopment #AIWithThiru #TechTrends"
+    },
+    {
+      "channel": "Krish Naik",
+      "priority": "high",
+      "videoId": "ATWGlP211no",
+      "publishedAt": "2026-12-31T06:34:49Z",
+      "title": "AI System Design Studio Launch For Community For FREE",
+      "url": "https://www.youtube.com/watch?v=ATWGlP211no",
+      "durationSeconds": 615,
+      "duration": "10:15",
+      "description": "AI System Design Studio is now live, and it is completely free for the entire community.\n\nTry it here: https://ai-system-designer.krishnaik.in/\n\nCheck out our Complete AI System Design and Infrastructure Bootcamp \n\n🔗 Explore the syllabus and enroll:\nhttps://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15\n\n📅 Starts: January 3, 2027\n⏳ Duration: 6.5 months\n🕗 Live classes: Saturdays and Sundays, 8 PM–11 PM IST\n\n📞 Krish Naik Academy – Incase of any queries call our counselling team \n +91 91115 33440\n +91 84848 37781\n\nContact the team for course details, live bootcamps, AI PRO subscriptions, discounts and enrollment assistance.\n\n\n📚 What you’ll learn:\n\n✅ Modern AI software development workflows\n✅ AI coding agents, including Claude Code, Cursor, and OpenAI Codex\n✅ Always-on agents, tools, memory, and AgentOps\n✅ Inference engineering and GPU optimization\n✅ Batching, caching, quantization, and model serving\n✅ Self-hosting and fine-tuning open models\n✅ On-device AI and multimodal RAG\n✅ AI security, evaluation, observability, and deployment\n\n🛠️ Projects include:\n\n🔹 Self-hosting and fine-tuning an LLM\n🔹 Running an LLM on mobile devices\n🔹 Building multimodal enterprise document intelligence\n🔹 Developing an enterprise lead management system\n🔹 Building an AI receptionist\n🔹 Creating a desktop voice dictation SaaS application\n\nThe bootcamp focuses on practical implementation—understanding requirements, making architecture decisions, building projects, and evaluating how systems behave under real-world constraints.\n\nCHAPTERS\n0:00 What breaks first?\n0:10 AI System Design Studio is live\n0:37 Coding agents made coding easy\n1:13 Why AI system design matters now\n1:51 Meet the studio\n2:12 What is coming next\n2:28 50 systems and a complete simulator\n2:59 Get your own roadmap\n3:31 Demo 1: company knowledge chatbot\n4:15 Open the simulation and check the costs\n5:18 Increase the load and break it\n5:47 Fix the overloaded parts\n6:48 Challenges\n7:09 Demo 2: safe chatbot for a bank\n7:18 Where the prices come from\n8:56 Built for many customers, not a laptop\n9:20 How to start, free\n9:33 AI System Design and Infrastructure Bootcamp"
     },
     {
       "channel": "GaryVee",
